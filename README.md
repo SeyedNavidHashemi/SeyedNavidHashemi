@@ -24,11 +24,8 @@
 
 ### About
 
-I'm a recent Computer Engineering graduate interested in understanding and building intelligent systems.
-
-My academic and personal projects have taken me from **computer systems and low-level programming** to **machine learning, computer vision, and generative models**.
-
-I'm currently focused on strengthening my foundations, exploring new ideas, and turning what I learn into practical projects.
+Curious about how intelligence can be modelled, implemented and put to use. MSc student at the University of Tehran, learning mostly by building.
+I'm currently focused on NLP, IR and understanding foundations of Machine Learning.
 
 ### Interests
 
