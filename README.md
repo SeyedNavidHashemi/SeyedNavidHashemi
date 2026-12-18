@@ -33,7 +33,8 @@ I'm currently focused on NLP, IR and understanding foundations of Machine Learni
 
 ### Tools
 
-Python · C/C++ · Java · PyTorch · OpenCV · scikit-learn · NumPy · Pandas · Verilog · Git · Linux
+According to rapid growth of AI(AI tools and Whatever is needed for each project)
+In first half of 2026 I would say (Python · C/C++ · Java · PyTorch · OpenCV · scikit-learn · NumPy · Pandas · Verilog · Git · Linux)
 
 ---
 
