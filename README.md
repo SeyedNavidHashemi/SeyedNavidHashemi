@@ -39,4 +39,4 @@ In first half of 2026 I would say ->    (Python · C/C++ · Java · PyTorch · O
 
 ---
 
-<p align="center"> <img src="./image.png" alt="Football free-kick training against technology targets" width="100%" /> </p>
+<p align="center"> <img src="./banner.png" alt="Football free-kick training against technology targets" width="100%" /> </p>
