@@ -7,7 +7,7 @@
   <a href="mailto:navid.hashemi@ut.ac.ir">
     <img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
   </a> &nbsp;&nbsp;
-  <a href="https://seyednavidhashemi.github.io/NavSite/">
+  <a href="https://seyednavidhashemi.github.io">
     <img src="https://img.shields.io/badge/Website-181717?style=flat-square&logo=google-chrome&logoColor=white" alt="Website" />
   </a>
 </p>
